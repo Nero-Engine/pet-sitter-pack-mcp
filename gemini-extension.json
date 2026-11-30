@@ -1,0 +1,12 @@
+{
+  "name": "pet-sitter-pack",
+  "version": "1.0.0",
+  "description": "Pet Sitter Pack",
+  "mcpServers": {
+    "pet-sitter-pack": {
+      "httpUrl": "https://pet-sitter-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

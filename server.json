@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Nero-Engine/pet-sitter-pack",
+  "title": "Pet Sitter Pack",
+  "description": "Live UK weather for pets at home and burglary risk while away, plus sitting prices for pet sitters",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Nero-Engine/pet-sitter-pack-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://pet-sitter-pack.nerolabs.workers.dev/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pet-sitter-pack.nerolabs.workers.dev/mcp"
+    }
+  ]
+}
