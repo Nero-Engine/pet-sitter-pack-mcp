@@ -1,7 +1,7 @@
 {
   "name": "pet-sitter-pack",
-  "version": "1.0.0",
-  "description": "Pet Sitter Pack",
+  "version": "1.1.0",
+  "description": "Live UK weather for pets at home and burglary risk while away, plus sitting prices for pet sitters",
   "mcpServers": {
     "pet-sitter-pack": {
       "httpUrl": "https://pet-sitter-pack.nerolabs.workers.dev/mcp",

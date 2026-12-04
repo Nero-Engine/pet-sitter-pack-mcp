@@ -1,5 +1,7 @@
 # Pet Sitter Pack
 
+[![Pet Sitter Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/pet-sitter-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/pet-sitter-pack)
+
 Free tools, with live UK weather and burglary lookups, that a UK pet sitter's AI assistant uses: visit plans flagged for pets at home and outdoors, a home security plan while owners are away, prices and holiday totals, plain words rules on home boarding licences, keys, vets, escapes and terms, and checklists.
 
 **Endpoint:** `https://pet-sitter-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
